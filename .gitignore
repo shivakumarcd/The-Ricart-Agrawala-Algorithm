@@ -1,0 +1,21 @@
+# Compiled class files
+*.class
+
+# Build output directories
+bin/
+out/
+build/
+target/
+
+# IDE files
+*.jpage
+.idea/
+*.iml
+.eclipse/
+.settings/
+.classpath
+.project
+
+# Runtime output / log files
+# (configTry serves as both config and runtime log – keep the
+#  source config template but ignore generated run output)
